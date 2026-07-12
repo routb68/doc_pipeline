@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Local environment configuration
+certs/
+
+# Downloaded validation images (~536MB, regenerable via eval/build_manifest.py). Note:
+# validation_data/manifest.csv, label_audit_report.json, and reports/ are intentionally NOT
+# ignored -- they're small (<150KB total) and are the primary evidence behind the numbers
+# reported in README.md/REPORT.md.
+validation_data/images/
+validation_data/*.progress.json
+
+# Local model / dataset caches
+.cache/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

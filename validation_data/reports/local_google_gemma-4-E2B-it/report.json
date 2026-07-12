@@ -1,0 +1,566 @@
+{
+  "full_manifest": {
+    "per_class": {
+      "1": {
+        "class_name": "Clear and Readable",
+        "precision": 0.78125,
+        "recall": 0.704225352112676,
+        "f1": 0.7407407407407407,
+        "support": 142
+      },
+      "2": {
+        "class_name": "Content Cut",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 44
+      },
+      "3": {
+        "class_name": "Unclear/Unreadable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 114
+      },
+      "4": {
+        "class_name": "Random Image",
+        "precision": 0.3787878787878788,
+        "recall": 1.0,
+        "f1": 0.5494505494505495,
+        "support": 100
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          6,
+          2,
+          34
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          44
+        ],
+        [
+          0,
+          28,
+          0,
+          0,
+          86
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    "class4_bypass_count": 0,
+    "indeterminate_bucket": {
+      "bucket_size": 0,
+      "true_class_composition": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "decision_source_breakdown": {
+      "llm": 86,
+      "cv": 314
+    },
+    "roc_pr_auc": {
+      "1": {
+        "roc_auc": 0.7775958074025549,
+        "pr_auc": 0.5916305183638456
+      },
+      "2": {
+        "roc_auc": 0.49157303370786515,
+        "pr_auc": 0.11
+      },
+      "3": {
+        "roc_auc": 0.4965034965034965,
+        "pr_auc": 0.285
+      },
+      "4": {
+        "roc_auc": 0.7927166666666667,
+        "pr_auc": 0.5848161542417594
+      }
+    },
+    "calibration_ece": {
+      "1": 0.22161873357338496,
+      "2": 0.9287268132095718,
+      "3": 0.8107659378173422,
+      "4": 0.6054800118029632
+    },
+    "latency": {
+      "mean_seconds": 0.5813283674993727,
+      "p95_seconds": 1.5922108500017202
+    },
+    "sample_size": 400
+  },
+  "high_confidence_label_subset": {
+    "per_class": {
+      "1": {
+        "class_name": "Clear and Readable",
+        "precision": 0.24324324324324326,
+        "recall": 0.9,
+        "f1": 0.3829787234042553,
+        "support": 10
+      },
+      "2": {
+        "class_name": "Content Cut",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 38
+      },
+      "3": {
+        "class_name": "Unclear/Unreadable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 75
+      },
+      "4": {
+        "class_name": "Random Image",
+        "precision": 0.5376344086021505,
+        "recall": 1.0,
+        "f1": 0.6993006993006993,
+        "support": 100
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38
+        ],
+        [
+          0,
+          28,
+          0,
+          0,
+          47
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    "class4_bypass_count": 0,
+    "indeterminate_bucket": {
+      "bucket_size": 0,
+      "true_class_composition": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "decision_source_breakdown": {
+      "cv": 176,
+      "llm": 47
+    },
+    "roc_pr_auc": {
+      "1": {
+        "roc_auc": 0.8842723004694836,
+        "pr_auc": 0.22340322385165434
+      },
+      "2": {
+        "roc_auc": 0.5,
+        "pr_auc": 0.17040358744394618
+      },
+      "3": {
+        "roc_auc": 0.5,
+        "pr_auc": 0.336322869955157
+      },
+      "4": {
+        "roc_auc": 0.7685772357723577,
+        "pr_auc": 0.7133026871155266
+      }
+    },
+    "calibration_ece": {
+      "1": 0.7367567567567563,
+      "2": null,
+      "3": null,
+      "4": 0.44445083578664357
+    },
+    "latency": {
+      "mean_seconds": 0.4225866646297271,
+      "p95_seconds": 1.2536234250001144
+    },
+    "sample_size": 223
+  },
+  "per_source_breakdown": {
+    "midv500": {
+      "1": {
+        "class_name": "Clear and Readable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 32
+      },
+      "2": {
+        "class_name": "Content Cut",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 44
+      },
+      "3": {
+        "class_name": "Unclear/Unreadable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 24
+      },
+      "4": {
+        "class_name": "Random Image",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "places365": {
+      "1": {
+        "class_name": "Clear and Readable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "2": {
+        "class_name": "Content Cut",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "3": {
+        "class_name": "Unclear/Unreadable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "4": {
+        "class_name": "Random Image",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 100
+      }
+    },
+    "rvl_cdip": {
+      "1": {
+        "class_name": "Clear and Readable",
+        "precision": 1.0,
+        "recall": 0.91,
+        "f1": 0.9528795811518325,
+        "support": 100
+      },
+      "2": {
+        "class_name": "Content Cut",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "3": {
+        "class_name": "Unclear/Unreadable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "4": {
+        "class_name": "Random Image",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "smartdoc_qa": {
+      "1": {
+        "class_name": "Clear and Readable",
+        "precision": 0.24324324324324326,
+        "recall": 0.9,
+        "f1": 0.3829787234042553,
+        "support": 10
+      },
+      "2": {
+        "class_name": "Content Cut",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "3": {
+        "class_name": "Unclear/Unreadable",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 90
+      },
+      "4": {
+        "class_name": "Random Image",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    }
+  },
+  "failure_mode_examples": {
+    "1": {
+      "filepath": "validation_data\\images\\rvl_cdip_00006.png",
+      "true_class": 1,
+      "predicted_class": 2,
+      "confidence": 1.0,
+      "source": "cv",
+      "justification": "CV layer confidence sufficient; Vision-LLM fallback not invoked",
+      "cv_axis_trace": {
+        "edge_bbox": {
+          "confidence": 1.0,
+          "triggered": true,
+          "detail": "clipping_index=0.0000, contour_area_fraction=0.0582"
+        },
+        "blur_texture": {
+          "confidence": 0.61529733040649,
+          "triggered": true,
+          "detail": "laplacian_var=17838.75, contrast_std=75.33, noise_residual=23.13"
+        },
+        "background_histogram": {
+          "confidence": 0.0,
+          "triggered": false,
+          "detail": "white_peak_mass=0.6458, dark_content_mass=0.2830, is_bimodal_document=True"
+        }
+      }
+    },
+    "2": {
+      "filepath": "validation_data\\images\\midv500_00086.png",
+      "true_class": 2,
+      "predicted_class": 4,
+      "confidence": 1.0,
+      "source": "cv",
+      "justification": "CV background-homogeneity axis confirmed non-document with high confidence",
+      "cv_axis_trace": {
+        "edge_bbox": {
+          "confidence": 0.0,
+          "triggered": false,
+          "detail": "clipping_index=0.4491, contour_area_fraction=0.0000"
+        },
+        "blur_texture": {
+          "confidence": 0.9415398687538719,
+          "triggered": true,
+          "detail": "laplacian_var=7.36, contrast_std=51.36, noise_residual=0.45"
+        },
+        "background_histogram": {
+          "confidence": 1.0,
+          "triggered": true,
+          "detail": "white_peak_mass=0.0000, dark_content_mass=0.9723, is_bimodal_document=False"
+        }
+      }
+    },
+    "3": {
+      "filepath": "validation_data\\images\\midv500_00010.png",
+      "true_class": 3,
+      "predicted_class": 4,
+      "confidence": 0.9984640239272267,
+      "source": "cv",
+      "justification": "CV background-homogeneity axis confirmed non-document with high confidence",
+      "cv_axis_trace": {
+        "edge_bbox": {
+          "confidence": 0.0,
+          "triggered": false,
+          "detail": "clipping_index=0.3306, contour_area_fraction=0.0008"
+        },
+        "blur_texture": {
+          "confidence": 0.7369736044386298,
+          "triggered": true,
+          "detail": "laplacian_var=65.66, contrast_std=55.32, noise_residual=1.38"
+        },
+        "background_histogram": {
+          "confidence": 0.9984640239272267,
+          "triggered": true,
+          "detail": "white_peak_mass=0.0015, dark_content_mass=0.8720, is_bimodal_document=False"
+        }
+      }
+    },
+    "4": {
+      "filepath": "validation_data\\images\\places365_00048.png",
+      "true_class": 4,
+      "predicted_class": 4,
+      "confidence": 0.92218017578125,
+      "source": "cv",
+      "justification": "CV background-homogeneity axis confirmed non-document with high confidence",
+      "cv_axis_trace": {
+        "edge_bbox": {
+          "confidence": 0.0,
+          "triggered": false,
+          "detail": "clipping_index=0.2031, contour_area_fraction=0.0023"
+        },
+        "blur_texture": {
+          "confidence": 0.09270940307046262,
+          "triggered": false,
+          "detail": "laplacian_var=978.72, contrast_std=82.29, noise_residual=4.79"
+        },
+        "background_histogram": {
+          "confidence": 0.92218017578125,
+          "triggered": true,
+          "detail": "white_peak_mass=0.0778, dark_content_mass=0.7248, is_bimodal_document=False"
+        }
+      }
+    }
+  },
+  "class_pair_submatrices": {
+    "1_vs_2": {
+      "labels": [
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          100,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "1_vs_3": {
+      "labels": [
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          100,
+          2
+        ],
+        [
+          28,
+          0
+        ]
+      ]
+    },
+    "1_vs_4": {
+      "labels": [
+        1,
+        4
+      ],
+      "matrix": [
+        [
+          100,
+          34
+        ],
+        [
+          0,
+          100
+        ]
+      ]
+    },
+    "2_vs_3": {
+      "labels": [
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "2_vs_4": {
+      "labels": [
+        2,
+        4
+      ],
+      "matrix": [
+        [
+          0,
+          44
+        ],
+        [
+          0,
+          100
+        ]
+      ]
+    },
+    "3_vs_4": {
+      "labels": [
+        3,
+        4
+      ],
+      "matrix": [
+        [
+          0,
+          86
+        ],
+        [
+          0,
+          100
+        ]
+      ]
+    }
+  }
+}

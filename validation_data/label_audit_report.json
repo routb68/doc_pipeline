@@ -1,0 +1,44 @@
+{
+  "midv500::cv_heuristic_self_label": {
+    "source_dataset": "midv500",
+    "derivation_method": "cv_heuristic_self_label",
+    "sample_size": 24,
+    "agreed": 24,
+    "agreement_rate": 1.0
+  },
+  "midv500::geometric_derivation": {
+    "source_dataset": "midv500",
+    "derivation_method": "geometric_derivation",
+    "sample_size": 30,
+    "agreed": 30,
+    "agreement_rate": 1.0
+  },
+  "places365::assumed_by_construction": {
+    "source_dataset": "places365",
+    "derivation_method": "assumed_by_construction",
+    "sample_size": 50,
+    "agreed": 50,
+    "agreement_rate": 1.0
+  },
+  "rvl_cdip::assumed_by_construction": {
+    "source_dataset": "rvl_cdip",
+    "derivation_method": "assumed_by_construction",
+    "sample_size": 30,
+    "agreed": 30,
+    "agreement_rate": 1.0
+  },
+  "smartdoc_qa::explicit_annotation": {
+    "source_dataset": "smartdoc_qa",
+    "derivation_method": "explicit_annotation",
+    "sample_size": 30,
+    "agreed": 30,
+    "agreement_rate": 1.0
+  },
+  "smartdoc_qa::filename_structure_inference": {
+    "source_dataset": "smartdoc_qa",
+    "derivation_method": "filename_structure_inference",
+    "sample_size": 15,
+    "agreed": 15,
+    "agreement_rate": 1.0
+  }
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docquality"
+version = "0.1.0"
+description = "Document quality and classification pre-validation pipeline (CV heuristics + Vision-LLM fallback)"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+docquality = "docquality.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docquality*", "eval*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
